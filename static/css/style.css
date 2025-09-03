@@ -1,0 +1,379 @@
+/* Global body styling */
+body.app-body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("../img/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #2c2c2c;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Overlay effect for readability */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 248, 220, 0.7); /* cornsilk overlay */
+  z-index: -1;
+}
+
+/* Header */
+.app-header {
+  background: vanilla;
+  background-color: #f3e5ab; /* Vanilla shade */
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 3px solid #deb887; /* burlywood for contrast */
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #4b2e2e;
+}
+
+.app-navbar {
+  margin-top: 0.5rem;
+}
+
+.privacy-link {
+  text-decoration: none;
+  color: #4b2e2e;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.privacy-link:hover {
+  color: #8b4513; /* SaddleBrown hover */
+}
+
+/* Main content */
+.app-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.search-form {
+  background: cornsilk;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 500px;
+  width: 100%;
+  justify-content: center;
+}
+
+.genre-input {
+  flex: 1;
+  padding: 0.7rem;
+  border: 2px solid #deb887;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.search-btn {
+  padding: 0.7rem 1.5rem;
+  background-color: #deb887;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #8b4513;
+}
+
+/* Footer */
+.app-footer {
+  text-align: center;
+  padding: 1rem;
+  background: #f3e5ab;
+  border-top: 3px solid #deb887;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4b2e2e;
+}
+
+/* Responsive Design */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .app-title {
+    font-size: 1.5rem;
+  }
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-btn {
+    width: 100%;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  .app-title {
+    font-size: 1.2rem;
+  }
+  .genre-input {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+  .search-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}
+
+
+/* Body styling with background image and cornsilk overlay */
+body.results-body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("https://images.unsplash.com/photo-1517602302552-471fe67acf66") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: #2c2c2c;
+  text-align: center;
+}
+
+body.results-body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 248, 220, 0.85); /* cornsilk overlay */
+  z-index: -1;
+}
+
+/* Title */
+.results-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #4b2e2e;
+  background-color: #f3e5ab; /* vanilla shade */
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Movies list */
+.movies-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  max-width: 600px;
+  width: 100%;
+}
+
+.movie-item {
+  background: cornsilk;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 8px;
+  border: 2px solid #deb887; /* burlywood border */
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.movie-title {
+  font-size: 1rem;
+  color: #4b2e2e;
+}
+
+.movie-rating {
+  font-size: 0.9rem;
+  color: #8b4513;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  background-color: #deb887;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.back-link:hover {
+  background-color: #8b4513;
+}
+
+/* Responsive Design */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .results-title {
+    font-size: 1.6rem;
+    padding: 0.8rem 1.5rem;
+  }
+  .movie-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  body.results-body {
+    padding: 1rem;
+  }
+  .results-title {
+    font-size: 1.3rem;
+    padding: 0.6rem 1rem;
+  }
+  .movie-title {
+    font-size: 0.95rem;
+  }
+  .movie-rating {
+    font-size: 0.8rem;
+  }
+  .back-link {
+    width: 100%;
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+}
+/* Body with background image + cornsilk overlay */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("https://images.unsplash.com/photo-1497032205916-ac775f0649ae") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #2c2c2c;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 248, 220, 0.9); /* cornsilk overlay */
+  z-index: -1;
+}
+
+/* Header */
+header {
+  background-color: #f3e5ab; /* vanilla */
+  padding: 1.5rem;
+  text-align: center;
+  border-bottom: 3px solid #deb887;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #4b2e2e;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  color: #5a3c3c;
+}
+
+/* Main content */
+main {
+  flex: 1;
+  padding: 2rem 15%;
+  line-height: 1.6;
+}
+
+section {
+  background: cornsilk;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid #deb887;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #4b2e2e;
+  font-size: 1.4rem;
+}
+
+section p, section ul {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+section ul {
+  padding-left: 1.2rem;
+}
+
+section li {
+  margin-bottom: 0.5rem;
+}
+
+/* Links */
+a {
+  color: #8b4513;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+
+/* Tablets */
+@media (max-width: 768px) {
+  main {
+    padding: 1.5rem 8%;
+  }
+  header h1 {
+    font-size: 1.7rem;
+  }
+  section h2 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+  main {
+    padding: 1rem;
+  }
+  header h1 {
+    font-size: 1.4rem;
+  }
+  section {
+    padding: 1rem;
+  }
+  section h2 {
+    font-size: 1.1rem;
+  }
+  section p, section li {
+    font-size: 0.9rem;
+  }
+}

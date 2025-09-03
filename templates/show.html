@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Top Movies</title>
+  <link rel = "stylesheet" href = "../static/css/style.css">
+
+</head>
+<body id="results-body" class="results-body">
+  <h1 id="results-title" class="results-title">
+    Top 10 Trending Movies in {{ genre }}
+  </h1>
+  
+  <ul id="movies-list" class="movies-list">
+    {% for movie in movies %}
+      <li class="movie-item">
+        <strong class="movie-title">{{ movie["title"] }}</strong>
+        <span class="movie-rating">(Rating: {{ movie["vote_average"] }})</span>
+      </li>
+    {% endfor %}
+  </ul>
+  
+  <a href="/" id="back-link" class="back-link">Back to Search</a>
+</body>
+</html>

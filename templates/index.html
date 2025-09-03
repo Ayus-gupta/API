@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API - Thanks You</title>
+  <link rel = "stylesheet" href = "../static/css/style.css">
+  <!-- Vue 3 -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body id="app" class="app-body">
+  <header id="header" class="app-header">
+    <h1 class="app-title"> Welcome to Movie API - Know Trending Movies </h1>
+    <nav style="text-align: right;" id="navbar" class="app-navbar">
+      <a href="/Privacy-Policy" id="privacy-link" class="privacy-link"><strong>Privacy Policy</strong></a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="app-main">
+    <form method="post" id="search-form" class="search-form">
+      <input type="text" placeholder="Type Genre" name="genre" id="genre-input" class="genre-input">
+      <!-- Call searching -->
+      <button type="submit" id="search-btn" class="search-btn">Search</button>
+    </form>
+  </main>
+
+  <footer id="footer" class="app-footer">
+    <p class="footer-text">© 2025 Movie API Application. All rights reserved.</p>
+  </footer>
+</body>
+</html>
